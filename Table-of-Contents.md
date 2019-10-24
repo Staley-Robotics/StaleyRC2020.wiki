@@ -2,6 +2,8 @@
 #### Original Author:
 #### Editors:
 
+This guide is built and designed for users to have quick reference on how to do things when pertaining to the robot.
+
 [Resources]()
 
 [Using Git]()
