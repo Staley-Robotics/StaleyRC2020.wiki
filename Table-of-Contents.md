@@ -3,10 +3,13 @@
 #### Editors:
 
 [Resources]()
+
 [Using Git]()
+
 [Commenting Code]()
+
 [Good Practices]()
-[Working with the robot]()
+#### Working with the robot
  - [Command based robots]()
  - [Computer to radio]()
  - [Hardware]()
@@ -14,9 +17,12 @@
  - [Software]()
     - [Autonomous]()
     - [PID Control]()
+    - [Enums]()
  - [Tools]()
     - [SmartDashboard]()
     - [Driverstation]()
 
 [Before the competition]()
+ - [FAQ]()
+ - [Competition Preperation]()
 
