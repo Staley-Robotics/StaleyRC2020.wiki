@@ -1,5 +1,7 @@
 ## Table of Contents
 
+[Home](Home)
+
 [Resources](Resources)
 
 [Using Git]()
