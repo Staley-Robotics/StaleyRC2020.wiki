@@ -6,7 +6,7 @@
 
 [Using Git NF](Using-Git)
 
-[Commenting Code NF](Commenting-Code)
+[Commenting Code](Commenting-Code)
 
 [Good Practices NF](Good-Practices)
 #### Working with the robot
