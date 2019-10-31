@@ -4,24 +4,24 @@
 
 [Resources](Resources)
 
-[Using Git NF]()
+[Using Git NF](Using-Git)
 
-[Commenting Code NF]()
+[Commenting Code NF](Commenting-Code)
 
-[Good Practices NF]()
+[Good Practices NF](Good-Practices)
 #### Working with the robot
  - [Command Based Programming](Command-Based-Programming)
- - [Computer to radio NF]()
- - [Hardware NF]()
+ - [Computer to radio NF](Computer-to-Radio)
+ - [Hardware NF](Hardware)
     - [Talons and Victors NF]()
- - [Software NF]()
-    - [Autonomous NF]()
-    - [PID Control NF]()
-    - [Enums NF]()
- - [Tools NF]()
-    - [SmartDashboard NF]()
-    - [Driverstation NF]()
+ - [Software NF](Software)
+    - [Autonomous NF](Autonomous)
+    - [PID Control NF](PID-Control)
+    - [Enums NF](Enums)
+ - [Tools NF](Tools)
+    - [SmartDashboard NF](SmartDashboard)
+    - [Driverstation NF](Driverstation)
 
-#### [Before the competition NF]()
- - [FAQ NF]()
- - [Competition Preperation NF]()
+#### Before the competition
+ - [FAQ NF](FAQ)
+ - [Competition Preperation NF](Competition-Preperation)
