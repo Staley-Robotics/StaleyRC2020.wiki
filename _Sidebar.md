@@ -8,7 +8,7 @@
 
 [Commenting Code](Commenting-Code)
 
-[Good Practices NF](Good-Practices)
+[Good Practices](Good-Practices)
 #### Working with the robot
  - [Command Based Programming](Command-Based-Programming)
  - [Computer to radio NF](Computer-to-Radio)
