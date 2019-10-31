@@ -1,9 +1,9 @@
 Sometimes when you code, you forget things that are quite important! Thus, here are some spicy links to some resources that you can use.
 
-WPI Lib
+WPI Lib (2019): [https://wpilib.screenstepslive.com/s/4485](https://wpilib.screenstepslive.com/s/4485)
 
-Reddit FRC
+Reddit FRC: [https://www.reddit.com/r/FRC/](https://www.reddit.com/r/FRC/)
 
-Chief Delphi
+Chief Delphi: [https://www.chiefdelphi.com/](https://www.chiefdelphi.com/)
 
 Java API: [https://docs.oracle.com/javase/7/docs/api/](https://docs.oracle.com/javase/7/docs/api/)
