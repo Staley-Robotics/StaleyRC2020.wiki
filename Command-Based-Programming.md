@@ -6,9 +6,7 @@ We can break the components of command based programming down into two main part
 
 **Commands** - You can think of these as actions that the subsystems do.  They perform tasks based on the capabilities that are defined in the subsystem.  Commands can be ran in response to user input (button press) or be scheduled (autonomous).
 
-**Subsystems** - Define the capabilities of each part of the robot.  Each subsystem refers to a section of the robot with a specific function. EX: Drive train, Elevator, 
-
-Here is an example of the structure for a subsystem and one command.
+**Subsystems** - Define the capabilities of each part of the robot.  Each subsystem refers to a section of the robot with a specific function. EX: Drive train, Elevator, Shooter
 
 ### Example
 
@@ -16,11 +14,12 @@ Here is an example of the structure for a subsystem and one command.
 
 This subsystem class would contain anything that pertains to that section of the robot: motor controllers that control the drive motors, encoders on the drive motors, gyro.
 
-The drive train would have some methods that do things with the components of the subsytem.
+The drive train would have some methods that do things with the components of the subsystem.
 
 * Drive train
   - arcadeDrive()
   - getEncoderValues()
+  - getGyroAngle()
 
 **Command** - Controller Drive
 
