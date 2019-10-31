@@ -18,7 +18,7 @@
     - [Autonomous NF](Autonomous)
     - [PID Control NF](PID-Control)
     - [Enums NF](Enums)
- - [Tools NF](Tools)
+ - Tools
     - [SmartDashboard NF](SmartDashboard)
     - [Driverstation NF](Driverstation)
 
