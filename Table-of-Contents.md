@@ -27,4 +27,4 @@ This guide is built and designed for users to have quick reference on how to do 
 [Before the competition]()
  - [FAQ]()
  - [Competition Preperation]()
-
+ - [Resources]()
