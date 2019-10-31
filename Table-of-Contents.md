@@ -12,7 +12,7 @@ This guide is built and designed for users to have quick reference on how to do 
 
 [Good Practices]()
 #### Working with the robot
- - [Command Based Programming](Command Based Programming)
+ - [Command Based Programming](wiki/Command-Based-Programming)
  - [Computer to radio]()
  - [Hardware]()
     - [Talons and Victors]()
