@@ -16,8 +16,8 @@
     - [Talons and Victors NF](Utilizing-Talons-Victors)
  - [Software NF](Software)
     - [Autonomous NF](Autonomous)
-    - [PID Control NF](PID-Control)
-    - [Enums NF](Enums)
+    - [PID Control](PID-Control)
+    - [Enums](Enums)
  - Tools
     - [SmartDashboard NF](SmartDashboard)
     - [Driverstation NF](Driverstation)
