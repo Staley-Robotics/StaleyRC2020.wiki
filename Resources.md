@@ -9,3 +9,5 @@ Reddit FRC: [https://www.reddit.com/r/FRC/](https://www.reddit.com/r/FRC/)
 Chief Delphi: [https://www.chiefdelphi.com/](https://www.chiefdelphi.com/)
 
 Java API: [https://docs.oracle.com/javase/7/docs/api/](https://docs.oracle.com/javase/7/docs/api/)
+
+If these do not help you, try asking a mentor or simply [Google it](https://lmgtfy.com/?q=how+to+robot&s=g)!
