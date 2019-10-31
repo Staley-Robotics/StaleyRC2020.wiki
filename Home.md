@@ -6,25 +6,24 @@ If you're here, you must have some questions about how the robot works or how to
 
 [Resources](Resources)
 
-[Using Git]()
+[Using Git NF](Using-Git)
 
-[Commenting Code]()
+[Commenting Code](Commenting-Code)
 
-[Good Practices]()
+[Good Practices](Good-Practices)
 #### Working with the robot
  - [Command Based Programming](Command-Based-Programming)
- - [Computer to radio]()
- - [Hardware]()
-    - [Talons and Victors]()
- - [Software]()
-    - [Autonomous]()
-    - [PID Control]()
-    - [Enums]()
- - [Tools]()
-    - [SmartDashboard]()
-    - [Driverstation]()
+ - [Computer to radio NF](Computer-to-Radio)
+ - [Hardware NF](Hardware)
+    - [Talons and Victors NF](Utilizing-Talons-Victors)
+ - [Software NF](Software)
+    - [Autonomous NF](Autonomous)
+    - [PID Control](PID-Control)
+    - [Enums](Enums)
+ - Tools
+    - [SmartDashboard NF](SmartDashboard)
+    - [Driverstation NF](Driverstation)
 
-[Before the competition]()
- - [FAQ]()
- - [Competition Preperation]()
-
+#### Before the competition
+ - [FAQ NF](FAQ)
+ - [Competition Preperation NF](Competition-Preperation)
