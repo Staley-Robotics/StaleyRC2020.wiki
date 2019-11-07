@@ -19,7 +19,7 @@ If you're here, you must have some questions about how the robot works or how to
  - [Software NF](Software)
     - [Autonomous NF](Autonomous)
     - [PID Control](PID-Control)
-    - [Enums](Enums)
+    - [State Control](State Control)
  - Tools
     - [SmartDashboard NF](SmartDashboard)
     - [Driverstation NF](Driverstation)
