@@ -1,1 +1,1 @@
-Tell Alex to hurry up and do this page!
+[SmartDashboard FRC Website](https://wpilib.screenstepslive.com/s/currentCS/m/smartdashboard)
