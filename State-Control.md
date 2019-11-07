@@ -36,7 +36,7 @@ if (shooter.shooterPivotState == ShooterPivotStates.USER_CONTROL)
 # Advanced Enums
 By default, enums can have limited usefulness as they only hold a name.
 
-Here we needed a name and also a value. Names by default are hollow - they are only a name. By using a
+Here we needed a name and also a value. Enums by default are hollow - they are only a name. By using a
 constructor, we attached a value to each name.
 ```
 public enum XBoxButtons {
