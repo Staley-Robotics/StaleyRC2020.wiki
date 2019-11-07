@@ -9,7 +9,7 @@ To do this, use the notation shown below
 ```java
 // *** This is the label ***
 ```
-
+# Ethan add example of the label
 ## Explanations
 It is imperative that when making methods, classes, algorithms and more, that you explain them. When writing the explanation, make sure you are clear and concise; ensure that any individual can understand what the block of code 
 does!
