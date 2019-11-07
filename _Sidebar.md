@@ -13,7 +13,7 @@
  - [Command Based Programming](Command-Based-Programming)
  - [Computer to radio NF](Computer-to-Radio)
  - [Hardware NF](Hardware)
-    - [Talons and Victors NF](Utilizing-Talons-Victors)
+    - [Motor Controllers NF](Motor-Controllers)
  - [Software NF](Software)
     - [Autonomous NF](Autonomous)
     - [PID Control](PID-Control)
