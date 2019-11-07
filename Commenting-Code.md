@@ -1,6 +1,6 @@
 Commenting code is a very important component of programming and collaboration, as it allows other developers to easily gain an understanding of your code and work quicker, rather than using time to read and understand how the code works. Ideally, when documenting your code, it should be descriptive enough for anyone to understand what the code actually does. Comment until your grandma could understand what the code does!
 
-# <span style ="color:red">---- Ethan what do you use to comment. Where are the keys on your keyboard?</span>
+# ---- Ethan what do you use to comment. Where are the keys on your keyboard? Very explicitly state what you comment with an example from robot code.
 ## Labels and Headings
 When creating related variables, or writing pieces of code which are used for similar pieces of the bot, it is important to label these blocks of code to help others identify these particular sections. For example, when you make the variables to hold speed controller ports, it is important to put them all under a label which states that those particular variables hold the speed controller ports. 
 
