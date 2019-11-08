@@ -1,1 +1,6 @@
-Tell Ryan to hurry up and do this page!
+software we use
+
+IntelliJ
+driverstation
+shuffleboard
+radio
