@@ -12,7 +12,7 @@
 #### Working with the robot
  - [Command Based Programming](Command-Based-Programming)
  - [Computer to radio](Computer-to-Radio)
- - [Hardware NF](Hardware)
+ - [Hardware](Hardware)
     - [Motor Controllers NF](Motor-Controllers)
  - [Software NF](Software)
     - [Autonomous NF](Autonomous)
