@@ -1,4 +1,4 @@
-The method of writing the robot program we use is called Command Based Programming.  Command based programming is a design pattern that helps us organize our robot programs.  Command based programming is when we create commands that tell the robot what to do and control it by sequencing those commands. By creating subsystems for the parts of the robot and commands that tell they subsystems what to do, we can control the robot using a complex series of those actions.
+The method of writing the robot program we use is called Command Based Programming.  Command based programming is a design pattern that helps us organize our robot programs.  Command based programming is when we create commands that tell the robot what to do and control it by sequencing those commands.
 
 We can break the components of command based programming down into two main parts:
 
