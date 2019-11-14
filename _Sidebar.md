@@ -24,4 +24,4 @@
 
 #### Before the competition
  - [FAQ NF](FAQ)
- - [Competition Preperation NF](Competition-Preperation)
+ - [Competition Preperation](Competition-Preperation)
