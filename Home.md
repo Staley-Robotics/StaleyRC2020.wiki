@@ -13,7 +13,7 @@ If you're here, you must have some questions about how the robot works or how to
 [Good Practices](Good-Practices)
 #### Working with the robot
  - [Command Based Programming](Command-Based-Programming)
- - [Computer to radio NF](Computer-to-Radio)
+ - [Computer to radio](Computer-to-Radio)
  - [Hardware NF](Hardware)
     - [Talons and Victors NF](Utilizing-Talons-Victors)
  - [Software NF](Software)
