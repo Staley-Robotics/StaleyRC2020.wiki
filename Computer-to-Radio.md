@@ -16,7 +16,7 @@ Connecting to the radio is a simple and easy process which isn't so hard to lear
 3. Right click on the wifi network connection and click on properties.
 4. Double click on Internet Protocol Version 4 (TCP/IPv4).
 5. Click on Use the following IP address, this makes the computer's IP static.
-6. For the IP address, input 10.49.59.69
+6. For the IP address, input 10.49.59.5
 7. The rest should just kinda exist
 8. Hit Ok and connect
 
